@@ -1,0 +1,274 @@
+/*=================================
+        GOOGLE FONT
+==================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/*=================================
+        RESET
+==================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/*=================================
+        BODY
+==================================*/
+
+body{
+
+    background:linear-gradient(135deg,#eef2ff,#f5f3ff,#ecfeff);
+
+    min-height:100vh;
+
+    padding:40px;
+
+}
+
+/*=================================
+        PAGE TITLE
+==================================*/
+
+h1{
+
+    text-align:center;
+
+    color:white;
+
+    background:linear-gradient(90deg,#4f46e5,#8b5cf6);
+
+    padding:20px;
+
+    border-radius:18px;
+
+    font-size:34px;
+
+    letter-spacing:1px;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.15);
+
+    margin-bottom:25px;
+
+}
+
+/*=================================
+        LINE
+==================================*/
+
+hr{
+
+    border:none;
+
+    height:2px;
+
+    background:#d1d5db;
+
+    margin:18px 0;
+
+}
+
+/*=================================
+        TABLE
+==================================*/
+
+table{
+
+    width:100%;
+
+    border-collapse:separate;
+
+    border-spacing:25px;
+
+}
+
+/*=================================
+        PANELS
+==================================*/
+
+td{
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:25px;
+
+    vertical-align:top;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.10);
+
+    transition:.35s;
+
+}
+
+td:hover{
+
+    transform:translateY(-5px);
+
+}
+
+/*=================================
+        SECTION HEADINGS
+==================================*/
+
+h2{
+
+    color:#4f46e5;
+
+    font-size:26px;
+
+    margin-bottom:10px;
+
+}
+
+/*=================================
+        SUB HEADINGS
+==================================*/
+
+h3{
+
+    color:#6366f1;
+
+    margin-bottom:10px;
+
+    margin-top:10px;
+
+}
+
+/*=================================
+        ANNOUNCEMENT TEXT
+==================================*/
+
+p{
+
+    color:#555;
+
+    line-height:28px;
+
+    background:#eef2ff;
+
+    padding:15px;
+
+    border-left:5px solid #4f46e5;
+
+    border-radius:10px;
+
+    margin-bottom:10px;
+
+}
+
+/*=================================
+        MESSAGE LIST
+==================================*/
+
+ul{
+
+    list-style:none;
+
+    margin-top:10px;
+
+}
+
+ul li{
+
+    background:#f5f3ff;
+
+    margin:12px 0;
+
+    padding:14px;
+
+    border-radius:10px;
+
+    font-weight:500;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+ul li:hover{
+
+    background:#4f46e5;
+
+    color:white;
+
+    transform:translateX(8px);
+
+}
+
+/*=================================
+        CHAT PANEL
+==================================*/
+
+td:last-child p{
+
+    background:#ecfeff;
+
+    border-left:5px solid #06b6d4;
+
+}
+
+/*=================================
+        SCROLLBAR
+==================================*/
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#4f46e5;
+
+    border-radius:20px;
+
+}
+
+/*=================================
+        RESPONSIVE
+==================================*/
+
+@media(max-width:900px){
+
+body{
+
+    padding:20px;
+
+}
+
+table{
+
+    display:block;
+
+}
+
+tr{
+
+    display:block;
+
+}
+
+td{
+
+    display:block;
+
+    width:100% !important;
+
+    margin-bottom:20px;
+
+}
+
+h1{
+
+    font-size:26px;
+
+}
+
+}

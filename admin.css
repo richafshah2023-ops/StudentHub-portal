@@ -1,0 +1,312 @@
+/*=================================
+        GOOGLE FONT
+==================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/*=================================
+        RESET
+==================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/*=================================
+        BODY
+==================================*/
+
+body{
+
+    background:linear-gradient(135deg,#f5f3ff,#ede9fe,#eef2ff);
+
+    min-height:100vh;
+
+    padding:30px;
+
+}
+
+/*=================================
+        HEADER
+==================================*/
+
+h2{
+
+    background:linear-gradient(90deg,#6d28d9,#8b5cf6);
+
+    color:white;
+
+    text-align:center;
+
+    padding:20px;
+
+    border-radius:16px;
+
+    font-size:30px;
+
+    letter-spacing:1px;
+
+    box-shadow:0 12px 30px rgba(109,40,217,.25);
+
+    margin-bottom:25px;
+
+}
+
+/*=================================
+        HORIZONTAL LINE
+==================================*/
+
+hr{
+
+    border:none;
+
+    height:2px;
+
+    background:#ddd;
+
+    margin:22px 0;
+
+}
+
+/*=================================
+        TABLE
+==================================*/
+
+table{
+
+    width:100%;
+
+    border-collapse:separate;
+
+    border-spacing:25px;
+
+}
+
+/*=================================
+        SIDEBAR
+==================================*/
+
+td:first-child{
+
+    width:22%;
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:25px;
+
+    vertical-align:top;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.08);
+
+}
+
+/*=================================
+        CONTENT
+==================================*/
+
+td:last-child{
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:30px;
+
+    vertical-align:top;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.08);
+
+}
+
+/*=================================
+        SECTION HEADINGS
+==================================*/
+
+h3{
+
+    color:#6d28d9;
+
+    margin-bottom:18px;
+
+    font-size:22px;
+
+}
+
+/*=================================
+        SIDEBAR MENU
+==================================*/
+
+ul{
+
+    list-style:none;
+
+}
+
+ul li{
+
+    background:#f3e8ff;
+
+    margin:14px 0;
+
+    padding:14px;
+
+    border-radius:12px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+    cursor:pointer;
+
+}
+
+ul li:hover{
+
+    background:#6d28d9;
+
+    color:white;
+
+    transform:translateX(8px);
+
+}
+
+/*=================================
+        PARAGRAPHS
+==================================*/
+
+p{
+
+    color:#555;
+
+    line-height:28px;
+
+    font-size:16px;
+
+}
+
+/*=================================
+        SYSTEM METRICS
+==================================*/
+
+h3:first-of-type + p{
+
+    background:#f5f3ff;
+
+    border-left:6px solid #6d28d9;
+
+    padding:18px;
+
+    border-radius:12px;
+
+    margin-bottom:20px;
+
+}
+
+/*=================================
+        PENDING APPROVALS
+==================================*/
+
+h3:nth-of-type(2)+p{
+
+    background:#fff7ed;
+
+    border-left:6px solid #f59e0b;
+
+    padding:18px;
+
+    border-radius:12px;
+
+    margin-bottom:20px;
+
+}
+
+/*=================================
+        RECENT ACTIONS
+==================================*/
+
+h3:nth-of-type(3)+p{
+
+    background:#ecfdf5;
+
+    border-left:6px solid #10b981;
+
+    padding:18px;
+
+    border-radius:12px;
+
+}
+
+/*=================================
+        HOVER EFFECT
+==================================*/
+
+td{
+
+    transition:.35s;
+
+}
+
+td:hover{
+
+    transform:translateY(-6px);
+
+}
+
+/*=================================
+        SCROLLBAR
+==================================*/
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#6d28d9;
+
+    border-radius:20px;
+
+}
+
+/*=================================
+        RESPONSIVE
+==================================*/
+
+@media(max-width:900px){
+
+table{
+
+    display:block;
+
+}
+
+tr{
+
+    display:block;
+
+}
+
+td{
+
+    display:block;
+
+    width:100% !important;
+
+    margin-bottom:20px;
+
+}
+
+h2{
+
+    font-size:22px;
+
+}
+
+}

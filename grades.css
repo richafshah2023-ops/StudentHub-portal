@@ -1,0 +1,270 @@
+/*=================================
+        GOOGLE FONT
+==================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/*=================================
+        RESET
+==================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/*=================================
+        BODY
+==================================*/
+
+body{
+
+    background:linear-gradient(135deg,#eef2ff,#fdf4ff,#ecfeff);
+
+    min-height:100vh;
+
+    padding:40px;
+
+}
+
+/*=================================
+        PAGE TITLE
+==================================*/
+
+h1{
+
+    text-align:center;
+
+    color:white;
+
+    background:linear-gradient(90deg,#4f46e5,#9333ea);
+
+    padding:20px;
+
+    border-radius:18px;
+
+    font-size:34px;
+
+    letter-spacing:1px;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.15);
+
+    margin-bottom:25px;
+
+}
+
+/*=================================
+        LINE
+==================================*/
+
+hr{
+
+    border:none;
+
+    height:2px;
+
+    background:#d1d5db;
+
+    margin-bottom:30px;
+
+}
+
+/*=================================
+        DROPDOWN
+==================================*/
+
+select{
+
+    display:block;
+
+    margin:auto;
+
+    width:280px;
+
+    padding:14px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:white;
+
+    font-size:16px;
+
+    outline:none;
+
+    cursor:pointer;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+select:hover{
+
+    transform:translateY(-2px);
+
+}
+
+select:focus{
+
+    box-shadow:0 0 0 3px rgba(79,70,229,.25);
+
+}
+
+/*=================================
+        TABLE
+==================================*/
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    background:white;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    box-shadow:0 18px 40px rgba(0,0,0,.10);
+
+}
+
+/*=================================
+        TABLE HEADER
+==================================*/
+
+th{
+
+    background:linear-gradient(90deg,#4f46e5,#9333ea);
+
+    color:white;
+
+    padding:18px;
+
+    font-size:17px;
+
+}
+
+/*=================================
+        TABLE DATA
+==================================*/
+
+td{
+
+    text-align:center;
+
+    padding:20px;
+
+    border:1px solid #e5e7eb;
+
+    color:#555;
+
+    transition:.3s;
+
+}
+
+tr:hover td{
+
+    background:#eef2ff;
+
+}
+
+/*=================================
+        EMPTY CELLS
+==================================*/
+
+td:empty{
+
+    background:#fafafa;
+
+}
+
+/*=================================
+        CGPA CARD
+==================================*/
+
+h2{
+
+    width:260px;
+
+    margin:35px auto;
+
+    text-align:center;
+
+    color:white;
+
+    background:linear-gradient(90deg,#10b981,#059669);
+
+    padding:18px;
+
+    border-radius:16px;
+
+    box-shadow:0 12px 25px rgba(16,185,129,.30);
+
+    transition:.3s;
+
+}
+
+h2:hover{
+
+    transform:scale(1.05);
+
+}
+
+/*=================================
+        SCROLLBAR
+==================================*/
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#4f46e5;
+
+    border-radius:20px;
+
+}
+
+/*=================================
+        RESPONSIVE
+==================================*/
+
+@media(max-width:900px){
+
+body{
+
+    padding:20px;
+
+}
+
+table{
+
+    display:block;
+
+    overflow-x:auto;
+
+}
+
+select{
+
+    width:100%;
+
+}
+
+h2{
+
+    width:100%;
+
+}
+
+}

@@ -1,0 +1,306 @@
+/*=================================
+        GOOGLE FONT
+==================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/*=================================
+        RESET
+==================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/*=================================
+        BODY
+==================================*/
+
+body{
+
+    background:linear-gradient(135deg,#eef4ff,#f5f3ff,#e0f2fe);
+
+    padding:40px;
+
+    min-height:100vh;
+
+}
+
+/*=================================
+        PAGE TITLE
+==================================*/
+
+h1{
+
+    text-align:center;
+
+    color:white;
+
+    background:linear-gradient(90deg,#4f46e5,#7c3aed);
+
+    padding:20px;
+
+    border-radius:18px;
+
+    font-size:34px;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.15);
+
+    margin-bottom:25px;
+
+}
+
+/*=================================
+        LINE
+==================================*/
+
+hr{
+
+    border:none;
+
+    height:2px;
+
+    background:#d1d5db;
+
+    margin-bottom:30px;
+
+}
+
+/*=================================
+        SEARCH AREA
+==================================*/
+
+form{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+    margin-bottom:30px;
+
+}
+
+/*=================================
+        INPUT
+==================================*/
+
+input[type=text]{
+
+    width:380px;
+
+    padding:14px 18px;
+
+    border:none;
+
+    border-radius:12px;
+
+    outline:none;
+
+    font-size:16px;
+
+    background:white;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+}
+
+/*=================================
+        DROPDOWN
+==================================*/
+
+select{
+
+    padding:14px;
+
+    border:none;
+
+    border-radius:12px;
+
+    font-size:15px;
+
+    cursor:pointer;
+
+    background:white;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+}
+
+/*=================================
+        COURSE TABLE
+==================================*/
+
+table{
+
+    width:100%;
+
+    border-spacing:25px;
+
+}
+
+/*=================================
+        COURSE CARD
+==================================*/
+
+td{
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:35px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+    cursor:pointer;
+
+}
+
+td:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 20px 40px rgba(79,70,229,.25);
+
+}
+
+/*=================================
+        CARD TITLE
+==================================*/
+
+h3{
+
+    color:#4f46e5;
+
+    margin-bottom:15px;
+
+    font-size:24px;
+
+}
+
+/*=================================
+        COURSE NAME
+==================================*/
+
+p{
+
+    color:#555;
+
+    font-size:17px;
+
+    margin-bottom:20px;
+
+}
+
+/*=================================
+        BUTTON EFFECT
+==================================*/
+
+td::after{
+
+    content:"Open Course";
+
+    display:inline-block;
+
+    margin-top:10px;
+
+    padding:10px 18px;
+
+    background:#4f46e5;
+
+    color:white;
+
+    border-radius:8px;
+
+    font-size:14px;
+
+    transition:.3s;
+
+}
+
+td:hover::after{
+
+    background:#312e81;
+
+}
+
+/*=================================
+        INPUT FOCUS
+==================================*/
+
+input[type=text]:focus{
+
+    box-shadow:0 0 0 3px rgba(79,70,229,.25);
+
+}
+
+select:focus{
+
+    box-shadow:0 0 0 3px rgba(79,70,229,.25);
+
+}
+
+/*=================================
+        SCROLLBAR
+==================================*/
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#4f46e5;
+
+    border-radius:20px;
+
+}
+
+/*=================================
+        RESPONSIVE
+==================================*/
+
+@media(max-width:900px){
+
+form{
+
+    flex-direction:column;
+
+}
+
+input[type=text]{
+
+    width:100%;
+
+}
+
+table,
+tr,
+td{
+
+    display:block;
+
+    width:100%;
+
+}
+
+td{
+
+    margin-bottom:20px;
+
+}
+
+}

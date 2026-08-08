@@ -1,0 +1,212 @@
+/*=================================
+        GOOGLE FONT
+==================================*/
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/*=================================
+        RESET
+==================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/*=================================
+        BODY
+==================================*/
+
+body{
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    min-height:100vh;
+
+    background:linear-gradient(135deg,#4F46E5,#7C3AED,#3B82F6);
+
+}
+
+/*=================================
+        SIGNUP BOX
+==================================*/
+
+center{
+
+    width:520px;
+
+    background:rgba(255,255,255,0.15);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:20px;
+
+    padding:40px;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.25);
+
+    border:1px solid rgba(255,255,255,.3);
+
+}
+
+/*=================================
+        TITLE
+==================================*/
+
+h1{
+
+    color:white;
+
+    font-size:36px;
+
+    margin-bottom:20px;
+
+    letter-spacing:1px;
+
+}
+
+/*=================================
+        LINE
+==================================*/
+
+hr{
+
+    border:none;
+
+    height:1px;
+
+    background:white;
+
+    opacity:.4;
+
+    margin-bottom:25px;
+
+}
+
+/*=================================
+        TABLE
+==================================*/
+
+table{
+
+    width:100%;
+
+}
+
+/*=================================
+        LABEL
+==================================*/
+
+td{
+
+    color:white;
+
+    text-align:left;
+
+    font-size:15px;
+
+}
+
+/*=================================
+        INPUTS
+==================================*/
+
+input[type=text],
+input[type=email],
+input[type=password],
+select{
+
+    width:100%;
+
+    margin-top:8px;
+
+    padding:14px;
+
+    border:none;
+
+    border-radius:12px;
+
+    outline:none;
+
+    font-size:15px;
+
+    background:white;
+
+}
+
+/*=================================
+        DROPDOWN
+==================================*/
+
+select{
+
+    cursor:pointer;
+
+}
+
+/*=================================
+        BUTTON
+==================================*/
+
+input[type=submit]{
+
+    width:100%;
+
+    padding:15px;
+
+    margin-top:30px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#2563EB;
+
+    color:white;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+input[type=submit]:hover{
+
+    background:#1E40AF;
+
+    transform:translateY(-3px);
+
+    box-shadow:0 10px 20px rgba(0,0,0,.3);
+
+}
+
+/*=================================
+        PLACEHOLDER
+==================================*/
+
+::placeholder{
+
+    color:#555;
+
+}
+
+/*=================================
+        RESPONSIVE
+==================================*/
+
+@media(max-width:600px){
+
+    center{
+
+        width:90%;
+
+    }
+
+}

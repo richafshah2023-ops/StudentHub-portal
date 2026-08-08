@@ -1,0 +1,212 @@
+/* =========================
+   GOOGLE FONT
+========================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* =========================
+   BODY
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(135deg,#4F46E5,#7C3AED,#3B82F6);
+}
+
+/* =========================
+   LOGIN BOX
+========================= */
+
+center{
+
+    width:430px;
+
+    background:rgba(255,255,255,0.15);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:20px;
+
+    padding:40px;
+
+    box-shadow:0 15px 40px rgba(0,0,0,0.25);
+
+    border:1px solid rgba(255,255,255,0.3);
+}
+
+/* =========================
+   TITLE
+========================= */
+
+h1{
+
+    color:white;
+
+    margin-bottom:20px;
+
+    font-size:36px;
+
+    letter-spacing:1px;
+}
+
+/* =========================
+   LINE
+========================= */
+
+hr{
+
+    border:none;
+
+    height:1px;
+
+    background:white;
+
+    opacity:0.4;
+
+    margin-bottom:30px;
+}
+
+/* =========================
+   TABLE
+========================= */
+
+table{
+
+    width:100%;
+}
+
+/* =========================
+   LABEL
+========================= */
+
+td{
+
+    color:white;
+
+    text-align:left;
+
+    font-size:15px;
+}
+
+/* =========================
+   INPUT
+========================= */
+
+input[type=email],
+input[type=password]{
+
+    width:100%;
+
+    padding:14px;
+
+    border:none;
+
+    border-radius:12px;
+
+    margin-top:8px;
+
+    font-size:15px;
+
+    outline:none;
+
+    background:white;
+}
+
+/* =========================
+   CHECKBOX
+========================= */
+
+input[type=checkbox]{
+
+    margin-top:20px;
+}
+
+/* =========================
+   LINKS
+========================= */
+
+a{
+
+    color:white;
+
+    text-decoration:none;
+
+    font-size:14px;
+
+    transition:.3s;
+}
+
+a:hover{
+
+    color:#FFE082;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+input[type=submit],
+input[type=button]{
+
+    width:140px;
+
+    padding:12px;
+
+    margin-top:30px;
+
+    border:none;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+    color:white;
+
+    background:#2563EB;
+}
+
+input[type=submit]:hover,
+input[type=button]:hover{
+
+    background:#1E40AF;
+
+    transform:translateY(-3px);
+
+    box-shadow:0 10px 20px rgba(0,0,0,.3);
+}
+
+/* =========================
+   NEW USER
+========================= */
+
+p{
+
+    margin-top:30px;
+
+    color:white;
+
+    font-size:15px;
+}
+
+p a{
+
+    font-weight:600;
+}

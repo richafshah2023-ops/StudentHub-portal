@@ -1,0 +1,330 @@
+/*=================================
+        GOOGLE FONT
+==================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/*=================================
+        RESET
+==================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/*=================================
+        BODY
+==================================*/
+
+body{
+
+    background:linear-gradient(135deg,#eef4ff,#dbeafe,#eff6ff);
+
+    min-height:100vh;
+
+    padding:30px;
+
+}
+
+/*=================================
+        TOP BAR
+==================================*/
+
+h2{
+
+    background:linear-gradient(90deg,#2563eb,#3b82f6);
+
+    color:white;
+
+    text-align:center;
+
+    padding:20px;
+
+    border-radius:15px;
+
+    font-size:30px;
+
+    letter-spacing:1px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+
+    margin-bottom:25px;
+
+}
+
+/*=================================
+        LINE
+==================================*/
+
+hr{
+
+    border:none;
+
+    height:2px;
+
+    background:#d6d6d6;
+
+    margin:20px 0;
+
+}
+
+/*=================================
+        TABLE
+==================================*/
+
+table{
+
+    width:100%;
+
+    border-collapse:separate;
+
+    border-spacing:25px;
+
+}
+
+/*=================================
+        SIDEBAR
+==================================*/
+
+td:first-child{
+
+    width:22%;
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:25px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+    vertical-align:top;
+
+}
+
+/*=================================
+        CONTENT
+==================================*/
+
+td:last-child{
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:30px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+    vertical-align:top;
+
+}
+
+/*=================================
+        HEADINGS
+==================================*/
+
+h3{
+
+    color:#2563eb;
+
+    font-size:22px;
+
+    margin-bottom:18px;
+
+}
+
+/*=================================
+        SIDEBAR MENU
+==================================*/
+
+ul{
+
+    list-style:none;
+
+}
+
+ul li{
+
+    background:#e0f2fe;
+
+    margin:15px 0;
+
+    padding:14px;
+
+    border-radius:12px;
+
+    font-weight:500;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+ul li:hover{
+
+    background:#2563eb;
+
+    color:white;
+
+    transform:translateX(8px);
+
+}
+
+/*=================================
+        PARAGRAPH
+==================================*/
+
+p{
+
+    color:#555;
+
+    line-height:28px;
+
+    font-size:16px;
+
+}
+
+/*=================================
+        CLASS SUMMARY
+==================================*/
+
+h3:first-of-type + p{
+
+    background:#eff6ff;
+
+    border-left:6px solid #2563eb;
+
+    padding:18px;
+
+    border-radius:12px;
+
+    margin-bottom:20px;
+
+}
+
+/*=================================
+        TODAY'S CLASS
+==================================*/
+
+h3:nth-of-type(2)+p{
+
+    background:#ecfeff;
+
+    border-left:6px solid #06b6d4;
+
+    padding:18px;
+
+    border-radius:12px;
+
+    margin-bottom:20px;
+
+}
+
+/*=================================
+        EVALUATION
+==================================*/
+
+h3:nth-of-type(3)+p{
+
+    background:#fff7ed;
+
+    border-left:6px solid #f59e0b;
+
+    padding:18px;
+
+    border-radius:12px;
+
+    margin-bottom:20px;
+
+}
+
+/*=================================
+        RECENT SUBMISSION
+==================================*/
+
+h3:nth-of-type(4)+p{
+
+    background:#ecfdf5;
+
+    border-left:6px solid #10b981;
+
+    padding:18px;
+
+    border-radius:12px;
+
+}
+
+/*=================================
+        HOVER
+==================================*/
+
+td{
+
+    transition:.3s;
+
+}
+
+td:hover{
+
+    transform:translateY(-5px);
+
+}
+
+/*=================================
+        SCROLLBAR
+==================================*/
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#2563eb;
+
+    border-radius:20px;
+
+}
+
+/*=================================
+        RESPONSIVE
+==================================*/
+
+@media(max-width:900px){
+
+table{
+
+    display:block;
+
+}
+
+tr{
+
+    display:block;
+
+}
+
+td{
+
+    display:block;
+
+    width:100% !important;
+
+    margin-bottom:20px;
+
+}
+
+h2{
+
+    font-size:22px;
+
+}
+
+}

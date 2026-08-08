@@ -1,0 +1,329 @@
+/*=============================
+        GOOGLE FONT
+==============================*/
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/*=============================
+        RESET
+==============================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/*=============================
+        BODY
+==============================*/
+
+body{
+
+    background:linear-gradient(135deg,#eef2ff,#dbeafe,#f3e8ff);
+
+    min-height:100vh;
+
+    padding:30px;
+
+}
+
+/*=============================
+        TOP NAVIGATION
+==============================*/
+
+h2{
+
+    background:linear-gradient(90deg,#4f46e5,#7c3aed);
+
+    color:white;
+
+    padding:18px;
+
+    text-align:center;
+
+    border-radius:15px;
+
+    font-size:30px;
+
+    letter-spacing:1px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+
+    margin-bottom:25px;
+
+}
+
+/*=============================
+        LINE
+==============================*/
+
+hr{
+
+    border:none;
+
+    height:2px;
+
+    background:#d6d6d6;
+
+    margin:20px 0;
+
+}
+
+/*=============================
+        MAIN TABLE
+==============================*/
+
+table{
+
+    width:100%;
+
+    border-collapse:separate;
+
+    border-spacing:25px;
+
+}
+
+/*=============================
+        SIDEBAR
+==============================*/
+
+td:first-child{
+
+    width:22%;
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:25px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+    vertical-align:top;
+
+}
+
+/*=============================
+        CONTENT AREA
+==============================*/
+
+td:last-child{
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:30px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+    vertical-align:top;
+
+}
+
+/*=============================
+        HEADINGS
+==============================*/
+
+h3{
+
+    color:#4f46e5;
+
+    margin-bottom:18px;
+
+    font-size:22px;
+
+}
+
+/*=============================
+        SIDEBAR MENU
+==============================*/
+
+ul{
+
+    list-style:none;
+
+}
+
+ul li{
+
+    background:#eef2ff;
+
+    margin:15px 0;
+
+    padding:14px;
+
+    border-radius:10px;
+
+    font-weight:500;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+ul li:hover{
+
+    background:#4f46e5;
+
+    color:white;
+
+    transform:translateX(8px);
+
+}
+
+/*=============================
+        PARAGRAPHS
+==============================*/
+
+p{
+
+    color:#555;
+
+    font-size:16px;
+
+    line-height:30px;
+
+}
+
+/*=============================
+        KPI SECTION
+==============================*/
+
+h3:first-of-type{
+
+    margin-top:5px;
+
+}
+
+p:first-of-type{
+
+    background:#eef2ff;
+
+    border-left:6px solid #4f46e5;
+
+    padding:18px;
+
+    border-radius:12px;
+
+    font-weight:600;
+
+    color:#222;
+
+}
+
+/*=============================
+        DEADLINES
+==============================*/
+
+h3:nth-of-type(2){
+
+    margin-top:15px;
+
+}
+
+h3:nth-of-type(2)+p{
+
+    background:#fff7ed;
+
+    border-left:6px solid #f59e0b;
+
+    padding:18px;
+
+    border-radius:12px;
+
+}
+
+/*=============================
+        ANNOUNCEMENTS
+==============================*/
+
+h3:nth-of-type(3){
+
+    margin-top:15px;
+
+}
+
+h3:nth-of-type(3)+p{
+
+    background:#ecfdf5;
+
+    border-left:6px solid #10b981;
+
+    padding:18px;
+
+    border-radius:12px;
+
+}
+
+/*=============================
+        HOVER EFFECT
+==============================*/
+
+td{
+
+    transition:.3s;
+
+}
+
+td:hover{
+
+    transform:translateY(-4px);
+
+}
+
+/*=============================
+        SCROLLBAR
+==============================*/
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#6366f1;
+
+    border-radius:10px;
+
+}
+
+/*=============================
+        RESPONSIVE
+==============================*/
+
+@media(max-width:900px){
+
+table{
+
+    display:block;
+
+}
+
+tr{
+
+    display:block;
+
+}
+
+td{
+
+    display:block;
+
+    width:100% !important;
+
+    margin-bottom:20px;
+
+}
+
+h2{
+
+    font-size:22px;
+
+}
+
+}
