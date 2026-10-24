@@ -1,69 +1,139 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Student Dashboard</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudentHub Dashboard</title>
     <link rel="stylesheet" href="dashboard.css">
+    <script src="practical4.js" defer></script>
 </head>
 
 <body>
 
-<h2>
-Home |
-Courses |
-Assignments |
-Messages
-</h2>
+<header>
+    <h1>StudentHub</h1>
+    <p>Welcome to your Student Dashboard</p>
+</header>
+
+<!-- Hamburger Menu -->
+<button id="menuToggle" class="menu-toggle"
+        aria-expanded="false" aria-controls="mainNav">
+    ☰ Menu
+</button>
+
+<!-- Navigation -->
+<nav id="mainNav" class="main-nav">
+    <a href="dashboard.html">Home</a>
+    <a href="courses.html">Courses</a>
+    <a href="assignments.html">Assignments</a>
+    <a href="messages.html">Messages</a>
+</nav>
+
+<!-- Theme Switcher -->
+<div class="controls">
+    <button id="themeToggle">Switch to Dark Mode</button>
+</div>
+
+<!-- Notification Banner -->
+<div id="noticeBanner" class="notice-banner">
+    Welcome to StudentHub! Explore your student dashboard.
+    <button id="closeNotice" aria-label="Close notification">✖</button>
+</div>
 
 <hr>
 
-<table class="dashboard-table"> 
+<!-- Dashboard -->
+<table class="dashboard-table">
+    <tr>
+        <td width="25%" valign="top">
+            <h3>Sidebar</h3>
+            <ul>
+                <li>Dashboard</li>
+                <li>Timetable</li>
+                <li>Attendance</li>
+                <li>Grades</li>
+            </ul>
+        </td>
 
-<tr>
+        <td valign="top">
+            <h3>KPIs</h3>
+            <p>Attendance | Pending Assignments | CGPA</p>
 
-<td width="20%" valign="top">
+            <hr>
 
-<h3>Sidebar</h3>
+            <h3>Upcoming Deadlines</h3>
+            <p>No upcoming deadlines.</p>
 
-<ul>
-<li>Dashboard</li>
-<li>Timetable</li>
-<li>Attendance</li>
-<li>Grades</li>
-</ul>
+            <hr>
 
-</td>
-
-<td valign="top">
-
-<h3>KPIs</h3>
-
-<p>
-Attendance |
-Pending Assignments |
-CGPA
-</p>
-
-<hr>
-
-<h3>Upcoming Deadlines</h3>
-
-<p>
-No upcoming deadlines.
-</p>
-
-<hr>
-
-<h3>Announcements Feed</h3>
-
-<p>
-No announcements.
-</p>
-
-</td>
-
-</tr>
-
+            <h3>Announcements Feed</h3>
+            <p>No announcements.</p>
+        </td>
+    </tr>
 </table>
+
+<!-- Content Slider -->
+<section>
+    <h2>StudentHub Highlights</h2>
+
+    <div class="slider-card">
+        <h3 id="slideTitle">Upcoming Events</h3>
+        <p id="slideText">
+            Discover workshops, seminars and college activities.
+        </p>
+
+        <button id="prevSlide">Previous</button>
+        <button id="nextSlide">Next</button>
+    </div>
+</section>
+
+<!-- FAQ Accordion -->
+<section>
+    <h2>Frequently Asked Questions</h2>
+
+    <button class="faq-question" aria-expanded="false">
+        What is StudentHub?
+    </button>
+    <div class="faq-answer" hidden>
+        <p>StudentHub is a portal for student information, events and activities.</p>
+    </div>
+
+    <button class="faq-question" aria-expanded="false">
+        How can I view college events?
+    </button>
+    <div class="faq-answer" hidden>
+        <p>Visit the Courses or Events section to explore college activities.</p>
+    </div>
+
+    <button class="faq-question" aria-expanded="false">
+        Can I update my profile?
+    </button>
+    <div class="faq-answer" hidden>
+        <p>You can manage your student information through your profile.</p>
+    </div>
+</section>
+
+<!-- Modal Popup -->
+<section>
+    <h2>Student Information</h2>
+    <button id="openModal">View Information</button>
+</section>
+
+<div id="infoModal" class="modal" hidden>
+    <div class="modal-content" role="dialog"
+         aria-modal="true" aria-labelledby="modalTitle">
+        <button id="closeModal" class="modal-close"
+                aria-label="Close popup">✖</button>
+        <h2 id="modalTitle">Student Information</h2>
+        <p>Welcome to StudentHub! Use this portal to explore
+           courses, assignments and student activities.</p>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2026 StudentHub Portal</p>
+</footer>
 
 </body>
 </html>

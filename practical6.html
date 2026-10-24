@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudentHub - Dynamic Data</title>
+    <link rel="stylesheet" href="practical6.css">
+    <script src="practical6.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>StudentHub</h1>
+        <p>Dynamic Data Explorer</p>
+        <nav><a href="dashboard.html">Dashboard</a></nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Student Records</h2>
+            <label for="studentSearch">Search students</label>
+            <input id="studentSearch" type="search" placeholder="Name, email or course">
+
+            <label for="courseFilter">Filter by course</label>
+            <select id="courseFilter">
+                <option value="">All courses</option>
+                <option value="CE">Computer Engineering</option>
+                <option value="IT">Information Technology</option>
+                <option value="CSE">Computer Science</option>
+            </select>
+
+            <label for="studentSort">Sort by</label>
+            <select id="studentSort">
+                <option value="name">Name A–Z</option>
+                <option value="name-desc">Name Z–A</option>
+                <option value="year">Year: low to high</option>
+            </select>
+
+            <p id="studentStatus" aria-live="polite">Loading students...</p>
+            <div id="studentList" class="data-grid"></div>
+            <div id="studentPagination" class="pagination"></div>
+        </section>
+
+        <section>
+            <h2>Upcoming Events</h2>
+            <label for="eventSearch">Search events</label>
+            <input id="eventSearch" type="search" placeholder="Search event name">
+
+            <label for="eventCategory">Filter by category</label>
+            <select id="eventCategory">
+                <option value="">All categories</option>
+                <option value="Workshop">Workshop</option>
+                <option value="Cultural">Cultural</option>
+                <option value="Sports">Sports</option>
+                <option value="Technical">Technical</option>
+            </select>
+
+            <p id="eventStatus" aria-live="polite">Loading events...</p>
+            <div id="eventList" class="data-grid"></div>
+            <div id="eventPagination" class="pagination"></div>
+        </section>
+
+        <section>
+            <h2>Frequently Asked Questions</h2>
+            <label for="faqSearch">Search FAQs</label>
+            <input id="faqSearch" type="search" placeholder="Search questions">
+
+            <p id="faqStatus" aria-live="polite">Loading FAQs...</p>
+            <div id="faqList"></div>
+            <div id="faqPagination" class="pagination"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>StudentHub | Web Development Frameworks Practical 6</p>
+    </footer>
+</body>
+</html>

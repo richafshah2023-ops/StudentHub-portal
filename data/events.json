@@ -1,0 +1,18 @@
+
+[
+  {"id":1,"title":"Web Development Workshop","category":"Workshop","date":"2026-11-05","description":"Learn HTML, CSS and JavaScript."},
+  {"id":2,"title":"Annual Cultural Fest","category":"Cultural","date":"2026-11-08","description":"Music, dance and performances."},
+  {"id":3,"title":"Cricket Tournament","category":"Sports","date":"2026-11-12","description":"Interdepartmental cricket matches."},
+  {"id":4,"title":"AI Innovation Seminar","category":"Technical","date":"2026-11-15","description":"Explore artificial intelligence."},
+  {"id":5,"title":"CSS Design Workshop","category":"Workshop","date":"2026-11-18","description":"Create responsive web layouts."},
+  {"id":6,"title":"Dance Competition","category":"Cultural","date":"2026-11-20","description":"Showcase your dance talent."},
+  {"id":7,"title":"Football Match","category":"Sports","date":"2026-11-22","description":"College football championship."},
+  {"id":8,"title":"Cybersecurity Talk","category":"Technical","date":"2026-11-24","description":"Learn basic online security."},
+  {"id":9,"title":"JavaScript Lab","category":"Workshop","date":"2026-11-26","description":"Practice DOM manipulation."},
+  {"id":10,"title":"Drama Festival","category":"Cultural","date":"2026-11-28","description":"Student theatre performances."},
+  {"id":11,"title":"Badminton Event","category":"Sports","date":"2026-12-01","description":"Singles and doubles matches."},
+  {"id":12,"title":"Cloud Computing Talk","category":"Technical","date":"2026-12-03","description":"Introduction to cloud services."},
+  {"id":13,"title":"Git and GitHub Workshop","category":"Workshop","date":"2026-12-05","description":"Learn version control basics."},
+  {"id":14,"title":"Photography Contest","category":"Cultural","date":"2026-12-08","description":"Submit your best photographs."},
+  {"id":15,"title":"Chess Competition","category":"Sports","date":"2026-12-10","description":"Compete with fellow students."}
+]

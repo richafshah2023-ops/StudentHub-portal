@@ -1,84 +1,130 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>StudentHub - Signup</title>
-     <link rel="stylesheet" href="signup.css">
+    <link rel="stylesheet" href="signup.css">
+    <script src="practical5.js" defer></script>
 </head>
 
 <body>
 
 <center>
+    <h1>StudentHub - Signup</h1>
+    <hr>
 
-<h1>StudentHub - Signup</h1>
-<hr>
+    <form class="signup-form" id="registrationForm" novalidate>
+        <table class="signup-table">
+            <tr><td><label for="studentName">Name</label></td></tr>
+            <tr>
+                <td>
+                    <input type="text" id="studentName" placeholder="Full name" autocomplete="name" required>
+                    <small class="error" id="studentNameError"></small>
+                </td>
+            </tr>
 
-<form class="signup-form">
+            <tr><td><br><label for="email">Email</label></td></tr>
+            <tr>
+                <td>
+                    <input type="email" id="email" placeholder="Email address" autocomplete="email" required>
+                    <small class="error" id="emailError"></small>
+                </td>
+            </tr>
 
-<table class="signup-table">
+            <tr><td><br><label for="mobile">Mobile Number</label></td></tr>
+            <tr>
+                <td>
+                    <input type="tel" id="mobile" placeholder="10-digit mobile number" maxlength="10" autocomplete="tel" required>
+                    <small class="error" id="mobileError"></small>
+                </td>
+            </tr>
 
-<tr>
-<td>Name</td>
-</tr>
+            <tr><td><br><label for="role">Role</label></td></tr>
+            <tr>
+                <td>
+                    <select id="role" required>
+                        <option value="">Select Role</option>
+                        <option value="Student">Student</option>
+                        <option value="Faculty">Faculty</option>
+                        <option value="Admin">Admin</option>
+                    </select>
+                    <small class="error" id="roleError"></small>
+                </td>
+            </tr>
 
-<tr>
-<td>
-<input type="text" placeholder="Name" size="45">
-</td>
-</tr>
+            <tr><td><br><label for="course">Course</label></td></tr>
+            <tr>
+                <td>
+                    <select id="course" required>
+                        <option value="">Select Course</option>
+                        <option value="CE">Computer Engineering</option>
+                        <option value="IT">Information Technology</option>
+                        <option value="CSE">Computer Science Engineering</option>
+                        <option value="Other">Other</option>
+                    </select>
+                    <small class="error" id="courseError"></small>
+                </td>
+            </tr>
 
-<tr>
-<td><br>Email</td>
-</tr>
+            <tr><td><br><label for="year">Year</label></td></tr>
+            <tr>
+                <td>
+                    <select id="year" required>
+                        <option value="">Select Year</option>
+                        <option value="1">First Year</option>
+                        <option value="2">Second Year</option>
+                        <option value="3">Third Year</option>
+                        <option value="4">Fourth Year</option>
+                    </select>
+                    <small class="error" id="yearError"></small>
+                </td>
+            </tr>
 
-<tr>
-<td>
-<input type="email" placeholder="Email" size="45">
-</td>
-</tr>
+            <tr><td><br>Gender</td></tr>
+            <tr>
+                <td class="gender-options">
+                    <label><input type="radio" name="gender" value="Female"> Female</label>
+                    <label><input type="radio" name="gender" value="Male"> Male</label>
+                    <label><input type="radio" name="gender" value="Other"> Other</label>
+                    <small class="error" id="genderError"></small>
+                </td>
+            </tr>
 
-<tr>
-<td><br>Role</td>
-</tr>
+            <tr><td><br><label for="password">Password</label></td></tr>
+            <tr>
+                <td>
+                    <input type="password" id="password" placeholder="Create password" autocomplete="new-password" required>
+                    <small class="error" id="passwordError"></small>
+                    <div class="strength-track">
+                        <div id="strengthBar"></div>
+                    </div>
+                    <small id="strengthText">Password strength: Not entered</small>
+                </td>
+            </tr>
 
-<tr>
-<td>
-<select>
-<option>Select Role</option>
-<option>Student</option>
-<option>Faculty</option>
-<option>Admin</option>
-</select>
-</td>
-</tr>
+            <tr><td><br><label for="confirmPassword">Confirm Password</label></td></tr>
+            <tr>
+                <td>
+                    <input type="password" id="confirmPassword" placeholder="Re-enter password" autocomplete="new-password" required>
+                    <small class="error" id="confirmPasswordError"></small>
+                </td>
+            </tr>
+        </table>
 
-<tr>
-<td><br>Password</td>
-</tr>
+        <p class="terms">
+            <label>
+                <input type="checkbox" id="terms">
+                I accept the terms and conditions.
+            </label>
+        </p>
+        <small class="error" id="termsError"></small>
 
-<tr>
-<td>
-<input type="password" placeholder="Password" size="45">
-</td>
-</tr>
+        <div id="formMessage" role="status" aria-live="polite"></div>
 
-<tr>
-<td><br>Confirm Password</td>
-</tr>
-
-<tr>
-<td>
-<input type="password" placeholder="Confirm Password" size="45">
-</td>
-</tr>
-
-</table>
-
-<br>
-
-<input type="submit" value="Create Account">
-
-</form>
-
+        <input type="submit" value="Create Account">
+    </form>
 </center>
 
 </body>

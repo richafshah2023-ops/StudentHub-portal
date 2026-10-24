@@ -1,0 +1,18 @@
+
+[
+  {"id":1,"question":"What is StudentHub?","answer":"A portal for student information and activities."},
+  {"id":2,"question":"How do I register?","answer":"Complete the registration form with valid details."},
+  {"id":3,"question":"How can I view courses?","answer":"Open the Courses page."},
+  {"id":4,"question":"Where are assignments listed?","answer":"Visit the Assignments page."},
+  {"id":5,"question":"How can I check attendance?","answer":"Open your attendance section."},
+  {"id":6,"question":"How do I view grades?","answer":"Visit the Grades page."},
+  {"id":7,"question":"Can I update my profile?","answer":"Use your profile settings if available."},
+  {"id":8,"question":"Where are college events shown?","answer":"Check the Events section."},
+  {"id":9,"question":"How do I contact faculty?","answer":"Use the Messages or Contact section."},
+  {"id":10,"question":"What is the timetable page?","answer":"It displays the student timetable."},
+  {"id":11,"question":"How do I reset my password?","answer":"Use the password reset option if available."},
+  {"id":12,"question":"What is a workshop?","answer":"A practical learning session on a topic."},
+  {"id":13,"question":"Can I search student records?","answer":"Yes, use the student search field."},
+  {"id":14,"question":"How does pagination work?","answer":"It divides records into smaller pages."},
+  {"id":15,"question":"What is Fetch API?","answer":"A JavaScript API for making asynchronous requests."}
+]
